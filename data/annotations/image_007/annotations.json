@@ -1,0 +1,55 @@
+{
+    "image": "image_007.jpg",
+    "image_width": 768,
+    "image_height": 1024,
+    "annotations": [
+        {
+            "id": 1,
+            "category": "industrial robotic arm",
+            "bbox_xyxy": [
+                425.11,
+                148.18,
+                762.15,
+                829.5
+            ],
+            "confidence": 0.3029,
+            "segmentation_mask": "data\\annotations\\image_007\\mask_1.png"
+        },
+        {
+            "id": 2,
+            "category": "industrial robotic arm",
+            "bbox_xyxy": [
+                2.75,
+                131.48,
+                760.35,
+                901.44
+            ],
+            "confidence": 0.3429,
+            "segmentation_mask": "data\\annotations\\image_007\\mask_2.png"
+        },
+        {
+            "id": 3,
+            "category": "industrial robotic arm",
+            "bbox_xyxy": [
+                183.72,
+                201.15,
+                379.47,
+                561.02
+            ],
+            "confidence": 0.322,
+            "segmentation_mask": "data\\annotations\\image_007\\mask_3.png"
+        },
+        {
+            "id": 4,
+            "category": "industrial robotic arm",
+            "bbox_xyxy": [
+                482.98,
+                148.83,
+                763.39,
+                828.98
+            ],
+            "confidence": 0.309,
+            "segmentation_mask": "data\\annotations\\image_007\\mask_4.png"
+        }
+    ]
+}

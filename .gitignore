@@ -1,0 +1,55 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset files
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.h5
+
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+
+models/weights/*
+!models/weights/.gitkeep
+
+# RAG vector database
+models/rag_database/
+
+# Logs
+*.log
+logs/*
+!logs/training_metrics.json
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Node/build files
+node_modules/
+dist/
+build/

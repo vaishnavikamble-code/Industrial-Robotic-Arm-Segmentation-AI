@@ -1,0 +1,19 @@
+{
+    "image": "image_012.jpg",
+    "image_width": 1024,
+    "image_height": 768,
+    "annotations": [
+        {
+            "id": 1,
+            "category": "industrial robotic arm",
+            "bbox_xyxy": [
+                46.05,
+                300.24,
+                941.52,
+                548.29
+            ],
+            "confidence": 0.7022,
+            "segmentation_mask": "data\\annotations\\image_012\\mask_1.png"
+        }
+    ]
+}
